@@ -157,10 +157,10 @@
       padding: 0; position: relative;
     }
     .carousel-wrapper::-webkit-scrollbar { display: none; }
-    .carousel-track { display: flex; gap: 12px; width: max-content; padding: 0 10%; }
+    .carousel-track { display: flex; align-items: flex-end; gap: 12px; width: max-content; padding: 0 10%; }
     .banner {
       flex: 0 0 auto; border-radius: 12px; overflow: hidden;
-      position: relative; height: 70px; background: #e5e7eb; cursor: pointer;
+      position: relative; height: 78px; background: #e5e7eb; cursor: pointer;
     }
     .banner-bg-img {
       position: absolute; top: 0; left: 0; width: 100%; height: 100%;
@@ -805,7 +805,7 @@
 
         <div class="carousel-wrapper" id="bannerCarousel">
           <div class="carousel-track" id="carouselTrack">
-            <div class="banner" id="banner1" onclick="document.getElementById('uploadBanner1').click()">
+            <div class="banner" id="banner1" style="height: 87px;" onclick="document.getElementById('uploadBanner1').click()">
               <div class="banner-placeholder" id="bannerBg1"><i class="fa-solid fa-image"></i></div>
               <img src="" alt="Banner 1" class="banner-bg-img" id="bannerImg1" style="display: none;">
             </div>
